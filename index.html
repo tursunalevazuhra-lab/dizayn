@@ -7,9 +7,9 @@
 <meta name="claude:search" content="Dizayn Master graphic design studio website in Uzbek and Russian. Visitors browse services and sample work slots and contact the studio by Telegram or phone. Light beige, khaki and white design.">
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--beige:#f0e8da;--khaki:#b7a77c;--deep:#655a3a;--ink:#2d291f;--on:#fff;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1f1d17;--beige:#2d2a20;--khaki:#8d7f59;--deep:#d8caa0;--ink:#f3eee1;--on:#1f1d17;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#1f1d17;--beige:#2d2a20;--khaki:#8d7f59;--deep:#d8caa0;--ink:#f3eee1;--on:#1f1d17;color-scheme:dark}
+:root{--bg:#f5f1ea;--beige:#d7c9b8;--khaki:#b2967d;--deep:#4a342a;--ink:#4a342a;--on:#f5f1ea;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#2b1f19;--beige:#4a342a;--khaki:#7d5a44;--deep:#d7c9b8;--ink:#f5f1ea;--on:#4a342a;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#2b1f19;--beige:#4a342a;--khaki:#7d5a44;--deep:#d7c9b8;--ink:#f5f1ea;--on:#4a342a;color-scheme:dark}
 html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0)}
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 Onest,system-ui,sans-serif}
@@ -46,6 +46,14 @@ figure img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 figcaption{padding:10px 14px;font-weight:600}
 footer{padding:30px 0;font-size:.9rem}
 #msg{margin-top:14px;min-height:1.6em;color:var(--deep);font-weight:600}
+.page{display:none}.page.show{display:block}
+.w{padding:0 28px}header .w{padding-top:28px;padding-bottom:28px}
+.hero{padding-top:88px;padding-bottom:112px;gap:72px}.btns{margin-top:44px;gap:16px}
+section{padding:80px 0 112px}h2{margin-bottom:56px}
+.list{column-gap:80px}.list li{padding:26px 0}.list b{font-weight:400;font-size:1.15rem}
+.grid{gap:32px}#msg{margin:24px 0 8px}
+nav a.on{border-bottom:2px solid var(--khaki)}
+.a1{background:#b2967d;color:#4a342a}.a3{background:#7d5a44;color:#f5f1ea}
 </style>
 </head>
 <body>
@@ -60,10 +68,9 @@ footer{padding:30px 0;font-size:.9rem}
 </div></header>
 
 <main id="top">
-<div class="w hero">
+<div class="page" id="p-home"><div class="w hero">
 <div>
 <h1 data-ru="Бренд, который запоминается">Esda qoladigan brend yaratamiz</h1>
-<p data-ru="Современный визуальный стиль для онлайн-магазинов, магазинов одежды, салонов красоты и кафе. Ценим качество и сдаём работу вовремя.">Onlayn do‘konlar, kiyim do‘konlari, go‘zallik salonlari va kafelar uchun zamonaviy visual uslub. Sifatni qadrlaymiz va ishni o‘z vaqtida topshiramiz.</p>
 <div class="btns">
 <a class="b" href="#contact" data-ru="Связаться с нами">Biz bilan bog‘lanish</a>
 <a class="b o" href="#works" data-ru="Смотреть работы">Ishlarni ko‘rish</a>
@@ -72,39 +79,39 @@ footer{padding:30px 0;font-size:.9rem}
 <div class="art" aria-hidden="true"><div class="a1">Aa</div><div class="a2">Dizayn<br>Master</div><div class="a3">DM</div></div>
 </div>
 
-<section class="alt" id="services"><div class="w">
+</div>
+
+<section class="page" id="p-services"><div class="w">
 <h2 data-ru="Наши услуги">Xizmatlarimiz</h2>
 <ul class="list">
-<li><b data-ru="Логотип">Logotip</b><span data-ru="Узнаваемый знак вашего бизнеса.">Biznesingizning taniqli belgisi.</span></li>
-<li><b data-ru="Пост для Instagram">Instagram post</b><span data-ru="Оформление ленты в едином стиле.">Lentangiz uchun yagona uslubdagi dizayn.</span></li>
-<li><b data-ru="Сторис">Storis</b><span data-ru="Для новинок и акций.">Yangilik va aksiyalar uchun.</span></li>
-<li><b data-ru="Рекламный баннер">Reklama banneri</b><span data-ru="Заметное и понятное объявление.">Ko‘zga tashlanadigan, tushunarli e’lon.</span></li>
-<li><b data-ru="Визитка">Vizitka</b><span data-ru="Ваши контакты в фирменном стиле.">Kontaktlaringiz brend uslubida.</span></li>
-<li><b data-ru="Прайс-лист">Prays-list</b><span data-ru="Услуги и цены в удобном виде.">Xizmat va narxlaringiz qulay ko‘rinishda.</span></li>
-<li><b data-ru="Карточка товара">Mahsulot kartochkasi</b><span data-ru="Показывает товар с лучшей стороны.">Mahsulotingizni chiroyli ko‘rsatadi.</span></li>
-<li><b data-ru="Брендбук">Brendbuk</b><span data-ru="Цвета, шрифты и правила вашего стиля.">Uslubingiz ranglari, shriftlari va qoidalari.</span></li>
-<li><b data-ru="Дизайн упаковки">Qadoqlash dizayni</b><span data-ru="Упаковка, которая создаёт уют и настроение.">Uyut va kayfiyat beradigan qadoq.</span></li>
+<li><b data-ru="Логотип">Logotip</b></li>
+<li><b data-ru="Пост для Instagram">Instagram post</b></li>
+<li><b data-ru="Сторис">Storis</b></li>
+<li><b data-ru="Рекламный баннер">Reklama banneri</b></li>
+<li><b data-ru="Визитка">Vizitka</b></li>
+<li><b data-ru="Прайс-лист">Prays-list</b></li>
+<li><b data-ru="Карточка товара">Mahsulot kartochkasi</b></li>
+<li><b data-ru="Брендбук">Brendbuk</b></li>
+<li><b data-ru="Дизайн упаковки">Qadoqlash dizayni</b></li>
 </ul>
 <p style="margin-top:24px" data-ru="Стоимость обсуждаем по телефону.">Narxlarni telefon orqali kelishamiz.</p>
 </div></section>
 
-<section id="works"><div class="w">
+<section class="page" id="p-works"><div class="w">
 <h2 data-ru="Готовые работы">Tayyor ishlarimiz</h2>
 <div class="grid" id="grid"></div>
 </div></section>
 
-<section class="alt" id="contact"><div class="w">
+<section class="page" id="p-contact"><div class="w">
 <h2 data-ru="Расскажите о вашем бизнесе">Biznesingiz haqida gapirib bering</h2>
-<p data-ru="Напишите в Telegram или позвоните: выслушаем вас и подберём подходящую услугу.">Telegramda yozing yoki qo‘ng‘iroq qiling: fikringizni tinglab, Sizga mos xizmatni taklif qilamiz.</p>
 <div class="btns">
 <a class="b" id="tg" href="#contact">Telegram</a>
 <a class="b o" id="tel" href="#contact" data-ru="Позвонить">Qo‘ng‘iroq qilish</a>
 </div>
 <p id="msg" role="status"></p>
-<p data-ru="Ташкент, Мирабад. Ежедневное время работы: 8:00–20:00.">Toshkent, Mirobod. Ish vaqti: 8:00–20:00.</p>
+<p data-ru="Ташкент, Мирабад. 8:00–20:00">Toshkent, Mirobod. 8:00–20:00</p>
 </div></section>
 </main>
-<footer><div class="w">© 2026 Dizayn Master</div></footer>
 
 <script>
 /* ===== SHU YERNI TO‘LDIRING ===== */
@@ -143,6 +150,14 @@ if(TELEGRAM){ $("tg").href = "https://t.me/" + TELEGRAM; $("tg").target = "_blan
 });
 let saved = "uz";
 try{saved = localStorage.getItem("lang") === "ru" ? "ru" : "uz"}catch(e){}
+function route(){
+  const h = ["services","works","contact"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "home";
+  document.querySelectorAll(".page").forEach(e => e.classList.toggle("show", e.id === "p-"+h));
+  document.querySelectorAll("nav a").forEach(a => a.classList.toggle("on", a.hash === "#"+h));
+  scrollTo({top:0,behavior:"instant"});
+}
+addEventListener("hashchange", route);
+route();
 setLang(saved);
 </script>
 </body>
